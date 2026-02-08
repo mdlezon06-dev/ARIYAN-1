@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Complete Tasks</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+.box{
+    background:#1c1c1c;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+}
+button{
+    padding:10px 20px;
+    font-size:16px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+.yt{background:#ff0000;color:#fff;}
+.tg{background:#0088cc;color:#fff;}
+.wa{background:#25D366;color:#fff;}
+.next{background:#00ff88;color:#000;display:none;}
+
+.check{
+    color:#00ff88;
+    font-size:20px;
+    display:none;
+}
+.timer{
+    font-size:22px;
+    margin:20px 0;
+}
+a{text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<h2>🔓 Complete All Tasks</h2>
+
+<!-- Earnlinks Timer -->
+<div class="box">
+    <h3>Wait 10 Seconds</h3>
+    <div class="timer" id="timer">10</div>
+    <button disabled id="continueBtn">Continue</button>
+</div>
+
+<!-- YouTube -->
+<div class="box">
+    <h3>🔴 YouTube</h3>
+    <a href="https://www.youtube.com/@ARIYAN-2.0H2" target="_blank"
+       onclick="doneTask('yt')">
+        <button class="yt">SUBSCRIBE</button>
+    </a>
+    <div class="check" id="yt">✔</div>
+</div>
+
+<!-- Telegram -->
+<div class="box">
+    <h3>🔵 Telegram</h3>
+    <a href="https://t.me/gwsakibstory1" target="_blank"
+       onclick="doneTask('tg')">
+        <button class="tg">JOIN</button>
+    </a>
+    <div class="check" id="tg">✔</div>
+</div>
+
+<!-- WhatsApp -->
+<div class="box">
+    <h3>🟢 WhatsApp</h3>
+    <a href="https://chat.whatsapp.com/LVjvz9sE37fI34ousCgGmQ?mode=gi_t"
+       target="_blank"
+       onclick="doneTask('wa')">
+        <button class="wa">FOLLOW</button>
+    </a>
+    <div class="check" id="wa">✔</div>
+</div>
+
+<!-- Next -->
+<button class="next" id="nextBtn" onclick="goNext()">NEXT</button>
+
+<script>
+let time = 10;
+let tasks = { yt:false, tg:false, wa:false };
+
+let timer = setInterval(()=>{
+    time--;
+    document.getElementById("timer").innerText = time;
+    if(time<=0){
+        clearInterval(timer);
+        document.getElementById("<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Complete Tasks</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+.box{
+    background:#1c1c1c;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+}
+button{
+    padding:10px 20px;
+    font-size:16px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+.yt{background:#ff0000;color:#fff;}
+.tg{background:#0088cc;color:#fff;}
+.wa{background:#25D366;color:#fff;}
+.next{background:#00ff88;color:#000;display:none;}
+
+.check{
+    color:#00ff88;
+    font-size:20px;
+    display:none;
+}
+.timer{
+    font-size:22px;
+    margin:20px 0;
+}
+a{text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<h2>🔓 Complete All Tasks</h2>
+
+<!-- Earnlinks Timer -->
+<div class="box">
+    <h3>Wait 10 Seconds</h3>
+    <div class="timer" id="timer">10</div>
+    <button disabled id="continueBtn">Continue</button>
+</div>
+
+<!-- YouTube -->
+<div class="box">
+    <h3>🔴 YouTube</h3>
+    <a href="https://www.youtube.com/@ARIYAN-2.0H2" target="_blank"
+       onclick="doneTask('yt')">
+        <button class="yt">SUBSCRIBE</button>
+    </a>
+    <div class="check" id="yt">✔</div>
+</div>
+
+<!-- Telegram -->
+<div class="box">
+    <h3>🔵 Telegram</h3>
+    <a href="https://t.me/gwsakibstory1" target="_blank"
+       onclick="doneTask('tg')">
+        <button class="tg">JOIN</button>
+    </a>
+    <div class="check" id="tg">✔</div>
+</div>
+
+<!-- WhatsApp -->
+<div class="box">
+    <h3>🟢 WhatsApp</h3>
+    <a href="https://chat.whatsapp.com/LVjvz9sE37fI34ousCgGmQ?mode=gi_t"
+       target="_blank"
+       onclick="doneTask('wa')">
+        <button class="wa">FOLLOW</button>
+    </a>
+    <div class="check" id="wa">✔</div>
+</div>
+
+<!-- Next -->
+<button class="next" id="nextBtn" onclick="goNext()">NEXT</button>
+
+<script>
+let time = 10;
+let tasks = { yt:false, tg:false, wa:false };
+
+let timer = setInterval(()=>{
+    time--;
+    document.getElementById("timer").innerText = time;
+    if(time<=0){
+        clearInterval(timer);
+        document.getElementById("continueBtn").disabled=false;
+        document.getElementById("continueBtn").innerText="Done";
+    }
+},1000);
+
+function doneTask(id){
+    setTimeout(()=>{
+        tasks[id]=true;
+        document.getElementById(id).style.display="block";
+        checkAll();
+    },1000);
+}
+
+function checkAll(){
+    if(tasks.yt && tasks.tg && tasks.wa){
+        document.getElementById("nextBtn").style.display="block";
+    }
+}
+
+function goNext(){
+    window.location.href =
+    "https://www.mediafire.com/file/8dwlxqajzwnrjhn/TheKingCheatsFix_V198.apks/file";
+}
+</script>
+
+</body>
+</html>").disabled=false;
+        document.getElementById("continueBtn").innerText="Done";
+    }
+},1000);
+
+function doneTask(id){
+    setTimeout(()=>{
+        tasks[id]=true;
+        document.getElementById(id).style.display="block";
+        checkAll();
+    },1000);
+}
+
+function checkAll(){
+    if(tasks.yt && tasks.tg && tasks.wa){
+        document.getElementById("nextBtn").style.display="block";
+    }
+}
+
+function goNext(){
+    window.location.href =
+    "https://www.mediafire.com/file/8dwlxqajzwnrjhn/TheKingCheatsFix_V198.apks/file";
+}
+</script>
+
+</body>
+</html>
